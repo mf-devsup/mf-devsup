@@ -49,13 +49,13 @@ Integrated systems, digital twins, simulation and projects combining multiple di
 
 ## Philosophy
 
-Build things. Explore ideas. Learn continuously.
+Tiny devs > Super mind
 
-This is an evolving collection of projects, experiments, practical tools and technical discoveries.
+Are results driven by intelligent solutions or incremental developments?
 
 ---
 
-*Building. Exploring. Learning.*
+* Optimizing. Exploring. Developing.*
 
 
 <!--
