@@ -1,5 +1,5 @@
 
-# MFDEVSUP
+# MF-devsup 🧑‍💻
 
 ### Building. Exploring. Learning.
 
@@ -7,7 +7,7 @@ A multidisciplinary collection of engineering projects, software tools, and tech
 
 ---
 
-## Areas of Exploration
+## Dev tracks
 
 ### ⚙️ Automation
 Industrial automation, PLC programming, HMI development and control systems.
