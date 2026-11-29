@@ -30,7 +30,7 @@ Software development, applications, web tools, scripts and automation utilities.
 
 <!-- AUTO-GENERATED: SOFTWARE-PROJECTS:END -->
 
-- **Knowledge Hub**
+**Knowledge Hub**
 <!-- AUTO-GENERATED: SOFTWARE-KNOWLEDGE:START -->
 - [Git Knowledge Hub](Software/Knowledge%20Hub/Git/)
   - [GitHub: Beyond the Basics](Software/Knowledge%20Hub/Git/github-beyond-the-basics/)
