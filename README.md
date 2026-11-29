@@ -14,10 +14,12 @@ Industrial automation, PLC programming, HMI development and control systems.
 
 - **Projects**
 <!-- AUTO-GENERATED: AUTOMATION-PROJECTS:START -->
+- No documented projects yet.
 <!-- AUTO-GENERATED: AUTOMATION-PROJECTS:END -->
 
 - **Knowledge Hub**
 <!-- AUTO-GENERATED: AUTOMATION-KNOWLEDGE:START -->
+- No documented knowledge areas yet.
 <!-- AUTO-GENERATED: AUTOMATION-KNOWLEDGE:END -->
 
 ### 💻 Software
@@ -25,10 +27,13 @@ Software development, applications, web tools, scripts and automation utilities.
 
 - **Projects**
 <!-- AUTO-GENERATED: SOFTWARE-PROJECTS:START -->
+- No documented projects yet.
 <!-- AUTO-GENERATED: SOFTWARE-PROJECTS:END -->
 
 - **Knowledge Hub**
 <!-- AUTO-GENERATED: SOFTWARE-KNOWLEDGE:START -->
+- [Git Knowledge Hub](Software/Knowledge%20Hub/Git/)
+  - [GitHub: Beyond the Basics](Software/Knowledge%20Hub/Git/github-beyond-the-basics/)
 <!-- AUTO-GENERATED: SOFTWARE-KNOWLEDGE:END -->
 
 
@@ -37,10 +42,12 @@ Robot programming, ROS/ROS 2, simulation, autonomous systems and intelligent rob
 
 - **Projects**
 <!-- AUTO-GENERATED: ROBOTICS-PROJECTS:START -->
+- No documented projects yet.
 <!-- AUTO-GENERATED: ROBOTICS-PROJECTS:END -->
 
 - **Knowledge Hub**
 <!-- AUTO-GENERATED: ROBOTICS-KNOWLEDGE:START -->
+- No documented knowledge areas yet.
 <!-- AUTO-GENERATED: ROBOTICS-KNOWLEDGE:END -->
 
 ### 🧠 AI & Data
@@ -48,10 +55,12 @@ Artificial intelligence, machine learning, data analytics and intelligent applic
 
 - **Projects**
 <!-- AUTO-GENERATED: AI-DATA-PROJECTS:START -->
+- No documented projects yet.
 <!-- AUTO-GENERATED: AI-DATA-PROJECTS:END -->
 
 - **Knowledge Hub**
 <!-- AUTO-GENERATED: AI-DATA-KNOWLEDGE:START -->
+- No documented knowledge areas yet.
 <!-- AUTO-GENERATED: AI-DATA-KNOWLEDGE:END -->
 
 ### 🔌 Embedded Systems
@@ -59,10 +68,12 @@ Microcontrollers, firmware, electronics and hardware-software integration.
 
 - **Projects**
 <!-- AUTO-GENERATED: EMBEDDED-PROJECTS:START -->
+- No documented projects yet.
 <!-- AUTO-GENERATED: EMBEDDED-PROJECTS:END -->
 
 - **Knowledge Hub**
 <!-- AUTO-GENERATED: EMBEDDED-KNOWLEDGE:START -->
+- No documented knowledge areas yet.
 <!-- AUTO-GENERATED: EMBEDDED-KNOWLEDGE:END -->
 
 ### 🔗 Cross-Disciplinary
@@ -70,10 +81,12 @@ Integrated systems, digital twins, simulation and projects combining multiple di
 
 - **Projects**
 <!-- AUTO-GENERATED: CROSS-DISCIPLINARY-PROJECTS:START -->
+- No documented projects yet.
 <!-- AUTO-GENERATED: CROSS-DISCIPLINARY-PROJECTS:END -->
 
 - **Knowledge Hub**
 <!-- AUTO-GENERATED: CROSS-DISCIPLINARY-KNOWLEDGE:START -->
+- No documented knowledge areas yet.
 <!-- AUTO-GENERATED: CROSS-DISCIPLINARY-KNOWLEDGE:END -->
 
 ---
