@@ -1,8 +1,8 @@
-# GitHub: Beyond the Basics
+# GitHub: Beyond the Basics 
 
 *A practical and technical guide to GitHub's development and automation capabilities.*
 
-## 1. Introduction — GitHub as a Development Platform
+## 1\. Introduction — GitHub as a Development Platform
 
 GitHub is widely known as a platform for hosting Git repositories and collaborating on software development. However, its capabilities extend far beyond basic version control operations such as committing, pushing, and pulling changes.
 
@@ -14,11 +14,11 @@ This guide explores GitHub from a practical and technical perspective. Rather th
 
 The objectives of this guide are to:
 
-- Develop a deeper understanding of GitHub's development and collaboration capabilities.
-- Explore practical features through real implementations.
-- Understand the underlying configuration, concepts, and mechanisms.
-- Investigate how different GitHub services can work together.
-- Document implementation experiences, technical decisions, challenges, and lessons learned.
+* Develop a deeper understanding of GitHub's development and collaboration capabilities.
+* Explore practical features through real implementations.
+* Understand the underlying configuration, concepts, and mechanisms.
+* Investigate how different GitHub services can work together.
+* Document implementation experiences, technical decisions, challenges, and lessons learned.
 
 ### 1.2 Learning Through Implementation
 
@@ -44,8 +44,9 @@ The guide is intended to remain an evolving technical resource rather than a fix
 
 To maintain technical accuracy, each topic distinguishes between:
 
-- **Implemented and tested:** Features that have been configured and verified in practice.
-- **Researched and understood:** Features whose concepts and functionality have been investigated but not yet implemented.
-- **Future possibilities:** Ideas and capabilities that may be explored later.
+* **Implemented and tested:** Features that have been configured and verified in practice.
+* **Researched and understood:** Features whose concepts and functionality have been investigated but not yet implemented.
+* **Future possibilities:** Ideas and capabilities that may be explored later.
 
 This distinction helps ensure that practical experience, technical understanding, and potential future developments are clearly separated.
+

@@ -1,4 +1,4 @@
-# Git Knowledge Hub
+# Git Knowledge Hub 
 
 A collection of practical guides, tutorials, and technical notes about Git, GitHub, and version control.
 
@@ -22,9 +22,10 @@ Open `index.html` in a browser to preview the site. No build step or package ins
 
 ## Structure
 
-- `index.html` — Knowledge Hub homepage
-- `guides.html` — guide catalogue
-- `topics.html` — topic catalogue
-- `about.html` — about the Knowledge Hub
-- `github-beyond-the-basics/` — featured guide and chapter pages
-- `assets/` — shared styles and JavaScript
+* `index.html` — Knowledge Hub homepage
+* `guides.html` — guide catalogue
+* `topics.html` — topic catalogue
+* `about.html` — about the Knowledge Hub
+* `github-beyond-the-basics/` — featured guide and chapter pages
+* `assets/` — shared styles and JavaScript
+
