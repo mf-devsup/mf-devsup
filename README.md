@@ -12,12 +12,12 @@ A multidisciplinary collection of engineering projects, software tools, and tech
 ### ⚙️ Automation
 Industrial automation, PLC programming, HMI development and control systems.
 
-- **Projects**
+ **Projects**
 <!-- AUTO-GENERATED: AUTOMATION-PROJECTS:START -->
 
 <!-- AUTO-GENERATED: AUTOMATION-PROJECTS:END -->
 
-- **Knowledge Hub**
+ **Knowledge Hub**
 <!-- AUTO-GENERATED: AUTOMATION-KNOWLEDGE:START -->
 
 <!-- AUTO-GENERATED: AUTOMATION-KNOWLEDGE:END -->
@@ -25,7 +25,7 @@ Industrial automation, PLC programming, HMI development and control systems.
 ### 💻 Software
 Software development, applications, web tools, scripts and automation utilities.
 
-- **Projects**
+ **Projects**
 <!-- AUTO-GENERATED: SOFTWARE-PROJECTS:START -->
 
 <!-- AUTO-GENERATED: SOFTWARE-PROJECTS:END -->
@@ -40,12 +40,12 @@ Software development, applications, web tools, scripts and automation utilities.
 ### 🤖 Robotics
 Robot programming, ROS/ROS 2, simulation, autonomous systems and intelligent robotics.
 
-- **Projects**
+ **Projects**
 <!-- AUTO-GENERATED: ROBOTICS-PROJECTS:START -->
 
 <!-- AUTO-GENERATED: ROBOTICS-PROJECTS:END -->
 
-- **Knowledge Hub**
+ **Knowledge Hub**
 <!-- AUTO-GENERATED: ROBOTICS-KNOWLEDGE:START -->
 
 <!-- AUTO-GENERATED: ROBOTICS-KNOWLEDGE:END -->
@@ -53,12 +53,12 @@ Robot programming, ROS/ROS 2, simulation, autonomous systems and intelligent rob
 ### 🧠 AI & Data
 Artificial intelligence, machine learning, data analytics and intelligent applications.
 
-- **Projects**
+ **Projects**
 <!-- AUTO-GENERATED: AI-DATA-PROJECTS:START -->
 
 <!-- AUTO-GENERATED: AI-DATA-PROJECTS:END -->
 
-- **Knowledge Hub**
+ **Knowledge Hub**
 <!-- AUTO-GENERATED: AI-DATA-KNOWLEDGE:START -->
 
 <!-- AUTO-GENERATED: AI-DATA-KNOWLEDGE:END -->
@@ -66,12 +66,12 @@ Artificial intelligence, machine learning, data analytics and intelligent applic
 ### 🔌 Embedded Systems
 Microcontrollers, firmware, electronics and hardware-software integration.
 
-- **Projects**
+ **Projects**
 <!-- AUTO-GENERATED: EMBEDDED-PROJECTS:START -->
 
 <!-- AUTO-GENERATED: EMBEDDED-PROJECTS:END -->
 
-- **Knowledge Hub**
+ **Knowledge Hub**
 <!-- AUTO-GENERATED: EMBEDDED-KNOWLEDGE:START -->
 
 <!-- AUTO-GENERATED: EMBEDDED-KNOWLEDGE:END -->
@@ -79,12 +79,12 @@ Microcontrollers, firmware, electronics and hardware-software integration.
 ### 🔗 Cross-Disciplinary
 Integrated systems, digital twins, simulation and projects combining multiple disciplines.
 
-- **Projects**
+ **Projects**
 <!-- AUTO-GENERATED: CROSS-DISCIPLINARY-PROJECTS:START -->
 
 <!-- AUTO-GENERATED: CROSS-DISCIPLINARY-PROJECTS:END -->
 
-- **Knowledge Hub**
+ **Knowledge Hub**
 <!-- AUTO-GENERATED: CROSS-DISCIPLINARY-KNOWLEDGE:START -->
 
 <!-- AUTO-GENERATED: CROSS-DISCIPLINARY-KNOWLEDGE:END -->
